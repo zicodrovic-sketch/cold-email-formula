@@ -1,35 +1,35 @@
-"""Trigger + Pain + Proof + Reply 1/2/3: cold email formula entry.
+"""4 Lines, 3 Subjects, 11 Minutes: cold email formula re-entry.
 
-Draft reasoning: an internal jury (two model families, both presentation
-orders) ranked this formula first of eight finalists on aggregate. It won
-on trigger-anchored relevance in line 1, one pain with an exact cost, one
-peer proof number, a single 15-minute CTA with two fixed times, and a
-follow-up that costs the reader one digit (reply 1/2/3) instead of a
-paragraph. A day-9 closer gives the thread a real exit. Five blanks make
-it copy-paste ready for any product; the rules line stops senders from
-faking personalization or inventing numbers.
+Revision reasoning: this hybrid replaces the incumbent (R1 rank
+3690/5150). A numbered title ("4 Lines, 3 Subjects, 11 Minutes") states
+the whole system up front. A complete filled example shows the email
+working, not just its blanks. A hard trigger gate (a real trigger in
+the last 30 days, otherwise no send) keeps personalization honest.
+The reply 1/2/3 follow-up costs the reader one digit, and a day-9
+closer gives the thread a real exit. The airy layout replaces the
+dense FILL line of the incumbent, so each block reads at a glance.
+An internal jury of two model families, each in both presentation
+orders, preferred this hybrid over the incumbent 4/4.
 
-Writes the formula (987 characters, inside the 1-1000 gate) to
+Writes the formula (921 characters, inside the 1-1000 gate) to
 /output/entry.txt.
 """
 
 import os
 
-FORMULA = """ONE FORMULA: Trigger + Pain + Proof + Reply 1/2/3
-SUBJECTS: [Company] + [trigger, 3 words] / Saw [trigger], [Name] / [Result] for [Company]?
-FILL 5 BLANKS: [trigger]=hiring, funding, new site, tool switch (<30 days). [pain]=its cost. [peer]=similar firm. [result]=their number. [days]=time to result.
-EMAIL (under 75 words):
+FORMULA = """4 Lines, 3 Subjects, 11 Minutes
+SUBJECTS: [Company] + [trigger]? / [Result] in [days] days / Saw [trigger], [Name]
+SEND ONLY IF: a real trigger in the last 30 days (hiring, funding, new site, tool switch).
+EMAIL (4 lines):
 [Name], saw [Company] [trigger] on [date].
-Teams at that stage usually lose [pain: e.g. 6 hrs/week to manual follow-up].
-[Peer] cut that to [result] in [days] days with [product].
-Worth a 15-minute look? Tue 10:00 or Thu 14:00?
-- [You]
-WHY: line 1 proves relevance. One pain, one number, one ask.
-FOLLOW-UP 1 (day 4, same thread):
-[Name], reply 1 = I send the 2-minute breakdown. Reply 2 = wrong person, point me right. Reply 3 = not now, I close the loop.
-FOLLOW-UP 2 (day 9, last):
-[Name], closing this Friday unless a 1, 2, or 3 says otherwise.
-RULES: no trigger, no send. Personalization is the trigger, not their name. Numbers checkable. Honor a 3 same day."""
+That stage usually costs [pain, e.g. 6 hrs/week chasing follow-ups].
+[Peer, similar size] cut it to [result] in [days] days with [product].
+Open to 11 minutes Tue 10:00 or Thu 14:00 to see if it fits?
+FILLED EXAMPLE:
+"Maya, saw Northwind hired 4 SDRs on Mar 3. New teams usually lose 6 hrs/week chasing follow-ups. Loopwork cut that to 1 hr in 21 days. Open to 11 minutes Thu 14:00?"
+FOLLOW-UP (day 4): Reply 1 = send the 2-min breakdown. 2 = wrong person, who owns this? 3 = not now, I close it.
+DAY 9 (last): Closing this Friday unless a 1, 2, or 3 says otherwise.
+WHY: trigger proves relevance; one pain, one number, one small ask. No trigger, no send."""
 
 
 def main() -> None:
